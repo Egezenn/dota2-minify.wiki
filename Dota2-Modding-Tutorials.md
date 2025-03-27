@@ -41,8 +41,7 @@ Some mods you download wont be packaged so you have to do it yourself, it's just
 * Extract the zip file
 * Put your mod files into "pak01_dir" folder
 * Run "Create vpk-archive from pak01_dir folder" it will create a file called pak01_dir.vpk in the folder you are in.
-* Follow steps here to load it into dota2
-<https://github.com/robbyz512/dota2-minify/wiki/Dota2-Modding-Tutorials#how-to-add-vpk-file>
+* Follow steps [here](https://github.com/Egezenn/dota2-minify/wiki/Dota2-Modding-Tutorials#how-to-add-vpk-file) to load it into dota2
 
 ## Panorama
 

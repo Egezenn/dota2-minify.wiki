@@ -2,7 +2,7 @@
 
 ## File Structure
 
-Read [VPK Basics](https://github.com/robbyz512/dota2-minify/wiki/Dota2-Modding-Tutorials#vpk-basics) first. You should understand what steam file extensions look like and what the VPK folder is.
+Read [VPK Basics](https://github.com/Egezenn/dota2-minify/wiki/Dota2-Modding-Tutorials#vpk-basics) first. You should understand what steam file extensions look like and what the VPK folder is.
 
 In Minify mods are the folders you find in your "mods" directory. Every mod in Minify uses this structure.
 
