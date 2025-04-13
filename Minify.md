@@ -91,9 +91,13 @@ You can use [Nuitka](https://nuitka.net/) or PyInstaller.
 ## Using Minify with a different language in dota2
 
 1. Go to your Steam Launch Options
-2. For example, if you want Spanish set your launch option to "-language spanish"
+2. Set your launch option to "-language <language of your choosing>"
 3. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
-4. Copy the `pak01_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_spanish`
+4. Copy the `pak01_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_\<language\>`
+
+> [!WARNING]
+> If you're going to use audio localizations, game will pull in new paks. For the mod and the localizations to not conflict:
+> Rename `pak01_dir.vpk` to `pakXX_dir` where `XX` represents any number that doesn't already exist in the dota_\<language\> folder.
 
 You must also have the language pack installed in Windows.
 
