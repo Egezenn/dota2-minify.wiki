@@ -78,9 +78,13 @@ To add your mod to Minify so you can patch with it.
 
 Simply create a folder in `dota2-minify/mods` for example `MyMod`
 
-## Compiling Minify
+## Source2Viewer
 
-You can use [Nuitka](https://nuitka.net/) or PyInstaller.
+This project requires the binaries of `Source2Viewer-CLI`. These files are downloaded automatically (on Windows and Linux) when you launch the application.
+
+To get them binaries manually, go to [here](https://github.com/SteamDatabase/ValveResourceFormat/releases/latest), download the corresponding **CLI** archive for your computer and extract the files into your Minify folder.
+
+## Compiling Minify
 
 1. [Download Python 3.12+](https://www.python.org/downloads/) (any version that is not too new or too old should work)
 
