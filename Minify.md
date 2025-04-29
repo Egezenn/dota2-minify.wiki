@@ -95,7 +95,7 @@ To get them binaries manually, go to [here](https://github.com/SteamDatabase/Val
 ## Using Minify with a different language in Dota2
 
 1. Go to your Steam Launch Options
-2. Set your launch option to "-language <language of your choosing>"
+2. Set your launch option to "-language \<language of your choosing\>"
 3. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
 4. Copy the `pak66_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_\<language\>`
 
