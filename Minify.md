@@ -97,7 +97,7 @@ To get them binaries manually, go to [here](https://github.com/SteamDatabase/Val
 1. Go to your Steam Launch Options
 2. Set your launch option to "-language \<language of your choosing\>"
 3. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
-4. Copy the `pak66_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_\<language\>`
+4. Copy the `pak66_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_<language>`
 
 > [!NOTE]
 > You can rename any `pakXX_dir.vpk`, to any digits of your liking. The pak with the highest number will overwrite/have priority over the previous ones.
