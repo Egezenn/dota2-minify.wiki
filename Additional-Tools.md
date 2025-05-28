@@ -1,12 +1,10 @@
-# No Bling alternative
+# No Bling alternative (Default Skins Mod)
 
 <https://github.com/No-Bling/DOTA>
 
-NoBling is a tool to change all the skins to default in Dota2. But since it uses scripts folder it does not work when using `-language` launch option, you have to bypass VAC to use it now and we don't do stuff like that in this project.
+NoBling was a tool to change all the skins to default in Dota2. However, it's quite outdated as of now and will not work out of the box.
 
-As an alternative you can use this (400mb) VPK that sets almost all skins to default. It's a work in progress, follow progress on #community-mods on discord.
+As an alternative you can use a VPK maintained by the Discord community that replaces all skins to default their defaults.
 
-1. Join Discord and download the latest zip file on `Default Skins Mod` by Lupin(yuyan_1986)
-2. Extract pak02_dir.vpk to Steam\steamapps\common\dota 2 beta\game\dota_minify
-
-If pak02_dir.vpk already exists you can just rename it to pak03_dir.vpk
+1. [Join the Discord](https://discord.gg/2YDnqpbcKM) and download the latest zip file from `Default Skins Mod`.
+2. Extract `pakXX_dir.vpk` to Minify folder

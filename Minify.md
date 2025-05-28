@@ -6,12 +6,15 @@ Read [VPK Basics](https://github.com/Egezenn/dota2-minify/wiki/Dota2-Modding-Tut
 
 In Minify mods are the folders you find in your "mods" directory. Every mod in Minify uses this structure.
 
-```
+```plaintext
 ExampleMod
-   files
+   /files/<files>
    blacklist.txt
    styling.txt
+   notes_<locale>.txt
 ```
+
+- For blacklist mods which replace stuff, add "Mute" or "Remove" words in front of the mod, it'll patch them last to resolve any conflicts.
 
 ***
 
@@ -24,7 +27,7 @@ These are files that will simply be put into the VPK. They should already be com
 
 Any paths you add here will be replaced by blank files, it is how you prevent sounds, particles, models, textures...etc from loading into the game.
 
-```
+```plaintext
 sounds\ambient\horn_dire.vsnd_c
 sounds\ambient\horn_radiant.vsnd_c
 ```
@@ -38,7 +41,7 @@ sounds\ambient\horn_radiant.vsnd_c
 
 Adding @@ **at the beginning** lets you use a URL to fetch paths from your text file online. This is useful if others are using your mods because you wouldn't need to send everyone your updated files.
 
-```
+```plaintext
 @@https://www.example.com/blacklist.txt
 ```
 
@@ -46,11 +49,21 @@ Adding @@ **at the beginning** lets you use a URL to fetch paths from your text 
 
 Adding >> **at the beginning** will blacklist everything in a folder in the VPK.
 
-```
+```plaintext
 >>particles\prime
 ```
 
 - Be careful because dota might be adding files to your blacklisted folders in future updates. So use it on very specific folders that don't add new features.
+
+#### \*\* prefix
+
+Adding \*\* **at the beginning** will blacklist everything using RegExp.
+
+```plaintext
+**taunt.*\.vsnd_c
+```
+
+- Use this feature carefully, otherwise you can end up with too big of a blacklist data.
 
 ***
 
@@ -60,7 +73,7 @@ Apply your own custom CSS to the panorama and any other .vcss files steam uses. 
 
 #### Example
 
-```
+```plaintext
 panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui-scale: 125%;} #TimeOfDayBG{ui-scale: 125%;}
 ```
 
@@ -74,9 +87,7 @@ panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui
 
 ## Adding your mod
 
-To add your mod to Minify so you can patch with it.
-
-Simply create a folder in `dota2-minify/mods` for example `MyMod`
+Simply create a folder in `dota2-minify/mods` for example `MyMod` in the format used by Minify.
 
 ## Source2Viewer
 
