@@ -101,7 +101,7 @@ To get them binaries manually, go to [here](https://github.com/SteamDatabase/Val
 
 2. Install requirements `pip install -r requirements.txt`
 
-3. Imitate the [workflow](https://github.com/Egezenn/dota2-minify/blob/stable/.github/workflows/release.yml)
+3. Imitate the [release workflow](https://github.com/Egezenn/dota2-minify/blob/main/.github/workflows/release.yml)
 
 ## Using Minify with a different language in Dota2
 
