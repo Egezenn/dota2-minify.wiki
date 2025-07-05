@@ -77,13 +77,14 @@ Apply your own custom CSS to the panorama and any other .vcss files steam uses. 
 panorama\styles\hud\dota_hud_top_bar @@ DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui-scale: 125%;} #TimeOfDayBG{ui-scale: 125%;}
 ```
 
-| Path                                 | Divider |                                                                                Style |
-|--------------------------------------|:-------:|-------------------------------------------------------------------------------------:|
-| panorama\styles\hud\dota_hud_top_bar |   @@    | DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui-scale: 125%;} #TimeOfDayBG{ui-scale: 125%;} |
+| Path                                   |  Divider  |                                                                                  Style |
+|----------------------------------------|:---------:|---------------------------------------------------------------------------------------:|
+| `panorama\styles\hud\dota_hud_top_bar` |   `@@`    | `DOTATopBar{ui-scale: 75%;} #TimeOfDay{ui-scale: 125%;} #TimeOfDayBG{ui-scale: 125%;}` |
 
 - Minify validates styling.txt paths exist before extracting.
 - It _does not_ validate your CSS because Panorama uses their own CSS rulesets and a validator would have to be written from scratch. If it doesn't work you probably made a typo. Test how everything looks with the Panorama first.
-- It is possible to link a remote styling.txt like with blacklist.txt
+- It is possible to link a remote `styling.txt` like with `blacklist.txt`
+- By appending `!` prefix, you can modify files from the `core` pak instead of the `game` pak.
 
 ## Adding your mod
 
