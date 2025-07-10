@@ -14,7 +14,11 @@ ExampleMod
    notes_<locale>.txt
 ```
 
-- For blacklist mods which replace stuff, add "Mute" or "Remove" words in front of the mod, it'll patch them last to resolve any conflicts.
+> [!NOTE]
+> For blacklist mods which replace stuff, add "Mute" or "Remove" words in front of the mod, it'll patch them last to resolve any conflicts.
+
+> [!TIP]
+> Comments are done via `#` prefix.
 
 ***
 
