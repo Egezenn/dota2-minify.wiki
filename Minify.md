@@ -110,10 +110,28 @@ To get them binaries manually, go to [here](https://github.com/SteamDatabase/Val
 
 ## Using Minify with a different language in Dota2
 
-1. Go to your Steam Launch Options
-2. Set your launch option to "-language \<language of your choosing\>"
-3. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
-4. Copy the `pak66_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_<language>`
+### Semi-automatic
+1. Set desired in-game language in Minify
+<img width="494" height="300" alt="image" src="https://github.com/user-attachments/assets/edef2ec4-f70c-408a-afbc-abf349518e75" />
+
+
+2. Patch using Minify (after selecting mods you want to use)
+
+
+3. Set Dota 2 Launch Option using provided command
+<img width="494" height="300" alt="image" src="https://github.com/user-attachments/assets/3e5e7672-7d1f-49ca-8f56-0f057a1c3975" />
+<img width="818" height="510" alt="image" src="https://github.com/user-attachments/assets/16d86471-4f1e-4e11-ad39-ceb6f613c878" />
+
+
+> [!NOTE]
+> Make sure only one -language \<language of your choosing\> is used
+
+### Manual 
+1. Patch using Minify (after selecting mods you want to use)
+2. Go to your Steam Launch Options
+3. Set your launch option to "-language \<language of your choosing\>"
+4. Navigate to `Steam\steamapps\common\dota 2 beta\game\dota_minify`
+5. Copy the `pak66_dir.vpk` file into `Steam\steamapps\common\dota 2 beta\game\dota_<language>`
 
 > [!NOTE]
 > You can rename any `pakXX_dir.vpk`, to any digits of your liking. The pak with the highest number will overwrite/have priority over the previous ones.
